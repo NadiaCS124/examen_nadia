@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Escribe en tu diario 🖋️</h2>
+  <form method="post">
+    <label for="title">Título:</label><br>
+    <input type="text" name="title" id="title" required style="width:100%;padding:8px;border-radius:8px;border:1px solid #ccc;">
+    <br><br>
+    <label for="content">Contenido:</label><br>
+    <textarea name="content" id="content" rows="8" required style="width:100%;padding:8px;border-radius:8px;border:1px solid #ccc;"></textarea>
+    <br><br>
+    <button type="submit" class="button">Guardar entrada</button>
+  </form>
+  <br>
+  <a href="{{ url_for('index') }}">← Volver al diario</a>
+{% endblock %}

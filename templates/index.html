@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Inicio - Mini Blog{% endblock %}
+{% block content %}
+<h2>Posts recientes</h2>
+{% for p in posts %}
+<article>
+<h3>{{ p['title'] }}</h3>
+<p>{{ p['content'] }}</p>
+<p><small>Por {{ p['username'] }} — {{ p['created_at'] }}</small></p>
+<hr>
+</article>
+{% else %}
+<p>No hay posts aún.</p>
+{% endfor %}
+{% endblock %}
